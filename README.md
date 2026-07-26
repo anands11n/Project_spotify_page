@@ -7,7 +7,7 @@ A Spotify-inspired **Web Player Landing Page** built using **HTML5** and **CSS3*
 ```text
 Project_spotify_page/
 ├── spotify/
-│   └── Project.html
+|─ Project.html
 ├── style.css
 ├── logo.png
 ├── library_icon.png
